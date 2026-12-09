@@ -1,0 +1,12 @@
+# Python
+backend/venv/
+__pycache__/
+*.py[cod]
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# System & IDE
+.DS_Store
+.vscode/
